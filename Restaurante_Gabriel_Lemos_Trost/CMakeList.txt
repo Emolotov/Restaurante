@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.16)
+project(Restaurante)
+
+set(CMAKE_CXX_STANDARD 23)   // Define padrão C++23
+
+include_directories(include) // Inclui pasta de headers
+
+file(GLOB SOURCES "src/*.cpp") // Coleta todos os .cpp da pasta src
+
+add_executable(restaurante ${SOURCES}) // Cria o executáve
